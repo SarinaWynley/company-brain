@@ -151,3 +151,17 @@ After changing the schema in `src/db/schema`, run `bun run db:generate`. It writ
 <p align="center">
   Built by <a href="https://supermemory.ai">supermemory</a>. Apache 2.0.
 </p>
+
+
+## Glossary
+
+| Term | Definition |
+|------|------------|
+| **Aggregate** | Cluster of domain entities treated as one unit |
+| **Repository** | Data access abstraction — Spring Data interface |
+| **DTO** | Data Transfer Object — shape for API I/O |
+| **Entity** | Persistent domain object (JPA `@Entity`) |
+| **Service** | Business logic layer |
+| **Controller** | HTTP endpoint handler |
+| **Persistence** | Database/storage concerns |
+| **Projection** | Optimized read model for specific queries |
