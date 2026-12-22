@@ -183,3 +183,9 @@ You are responsible for your quota and access policies.
 Add usage examples alongside new API bindings.
 ## License
 [![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
+
+## Contributing
+By submitting a pull request, you agree your contributions are licensed under Apache 2.0.
+## License
+[![License-Apache2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](https://apache.org/licenses/LICENSE-2.0)
